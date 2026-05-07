@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Strategy Reports</title>
+  <style>
+    :root {
+      --bg: #f5f2ea;
+      --ink: #171717;
+      --muted: #69645c;
+      --line: #d8d0c3;
+      --panel: #fffdf8;
+      --reborn: #22352d;
+      --second: #18181b;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Segoe UI", sans-serif;
+      background: linear-gradient(135deg, #f5f2ea, #e8e0d2);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+
+    main {
+      width: min(1080px, calc(100% - 40px));
+      margin: 0 auto;
+      padding: 56px 0 72px;
+    }
+
+    header {
+      margin-bottom: 28px;
+    }
+
+    .kicker {
+      color: var(--muted);
+      font-size: 13px;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 10px 0 8px;
+      font-size: clamp(34px, 6vw, 64px);
+      letter-spacing: 0;
+      line-height: 1.05;
+    }
+
+    .lead {
+      max-width: 680px;
+      margin: 0;
+      color: #3f3a33;
+      font-size: 18px;
+    }
+
+    .reports {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+      margin-top: 34px;
+    }
+
+    a.report {
+      display: flex;
+      min-height: 260px;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 26px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--panel);
+      color: inherit;
+      text-decoration: none;
+      box-shadow: 0 18px 50px rgba(45, 35, 22, .1);
+      transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+    }
+
+    a.report:hover {
+      transform: translateY(-3px);
+      border-color: #b6aa98;
+      box-shadow: 0 22px 60px rgba(45, 35, 22, .15);
+    }
+
+    .report h2 {
+      margin: 0;
+      font-size: 30px;
+      letter-spacing: 0;
+      line-height: 1.08;
+    }
+
+    .report p {
+      margin: 12px 0 0;
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .pill {
+      width: fit-content;
+      padding: 7px 11px;
+      border-radius: 999px;
+      color: #fff;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .reborn .pill {
+      background: var(--reborn);
+    }
+
+    .second {
+      background: #18181b;
+      color: #f4f4f5;
+      border-color: #303036;
+    }
+
+    .second p {
+      color: #c8c8cf;
+    }
+
+    .second .pill {
+      background: #f4f4f5;
+      color: #111;
+    }
+
+    footer {
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="kicker">Strategy Report Library</div>
+      <h1>Brand Strategy Reports</h1>
+      <p class="lead">REBORN과 SECOND BREATH 전략 정리본을 한 곳에서 열람할 수 있는 배포용 페이지입니다.</p>
+    </header>
+
+    <section class="reports" aria-label="전략 보고서 목록">
+      <a class="report reborn" href="./REBORN_strategy_summary.html">
+        <div>
+          <h2>REBORN</h2>
+          <p>폐배터리 추출 유가금속 기반 업사이클 주얼리 브랜드 전략 정리본</p>
+        </div>
+        <span class="pill">Open Report</span>
+      </a>
+
+      <a class="report second" href="./SECOND_BREATH_strategy_summary.html">
+        <div>
+          <h2>SECOND BREATH</h2>
+          <p>하이엔드 업사이클 스트리트웨어 브랜드 런칭 전략 정리본</p>
+        </div>
+        <span class="pill">Open Report</span>
+      </a>
+    </section>
+
+    <footer>Hosted with GitHub Pages.</footer>
+  </main>
+</body>
+</html>
